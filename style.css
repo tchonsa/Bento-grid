@@ -1,0 +1,282 @@
+@font-face {
+  font-family: 'DM Sans';
+  src: url('./assets/fonts/DMSans-VariableFont_opsz,wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src: url('./assets/fonts/DMSans-Italic-VariableFont_opsz,wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: italic;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+    background-color: hsla(257, 41%, 97%, 0.925);
+    font-family: 'DM Sans';
+}
+
+.container {
+    margin: 0 auto;
+    height: 100vh;
+    max-width: 45rem;
+    gap: 1.5rem;
+    display: grid;
+    grid-template-columns: 25% 25% 25% 25% ;
+    grid-template-rows: 30% 8% 7% 8% 30%;    
+}
+
+.box {
+    border-radius: 10px;
+    padding: 1.2rem;
+    text-align: left;
+    box-shadow: 10px 5px 15px 0 rgba(0, 0, 0, 0.1);
+}
+
+.one {
+    background-color: hsl(31, 66%, 93%);
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    transition: transform 0.4s ease;
+  transform-origin: center;
+}
+
+.one:hover {
+  transform: scale(1.15);
+}
+
+.one img {
+    width: 100%;
+}
+
+
+.two {
+    background-color: hsl(256, 67%, 59%);
+    grid-column-start: 2;
+    grid-column-end: 4;
+    grid-row: 1;
+    text-align: center;
+    color: hsl(254, 88%, 90%);
+    transition: transform 0.4s ease;
+}
+
+.two:hover {
+    transform: scale(1.15);
+}
+
+.two h1 {
+    margin: 0.5rem;
+    color: white;
+}
+
+.two img {
+    width: 35%;  
+}
+
+.two p {
+    margin: 0;
+}
+
+.three {
+    background-color: hsl(254, 88%, 90%);
+    grid-row-start: 1;
+    grid-row-end: 5 ;
+    overflow: hidden;
+    transition: transform 0.4s ease;
+}
+
+.three:hover {
+    transform: scale(1.15);
+}
+
+.three img {
+    width: 180%;
+    height: 50%;
+    
+}
+
+p {
+    font-size: 13px;
+}
+
+.four {
+    background-color: white;
+    grid-column-start: 2;
+    grid-row-start: 2;
+    grid-row-end: 5;
+    overflow: hidden;
+    transition: transform 0.4s ease;
+}
+
+.four:hover {
+    transform: scale(1.15);
+}
+
+.four img {
+    width: 150%;
+}
+
+.five {
+    background-color: hsl(39, 100%, 71%);
+    grid-row-start: 2;
+    grid-row-end: 5;
+    overflow: hidden;
+    transition: transform 0.4s ease;
+}
+
+.five:hover {
+    transform: scale(1.15);
+}
+
+.five img {
+    width: 100%;
+}
+
+.six {
+    background-color: hsl(39, 100%, 71%);
+    grid-row-start: 3;
+    grid-row-end: 6 ;
+    transition: transform 0.4s ease;
+}
+
+.six:hover {
+    transform: scale(1.15);
+}
+
+.six img {
+    width: 110%;
+}
+
+.seven {
+    background-color: white;
+    transition: transform 0.4s ease;
+}
+
+.seven:hover {
+    transform: scale(1.15);
+}
+
+.seven img {
+    width: 70%;
+}
+
+.seven h1 {
+    margin: 0;
+}
+
+.eight {
+    background-color: hsl(256, 67%, 59%);
+    grid-column-start: 3;
+    grid-column-end:5;
+    display: flex;
+    align-items:center;
+    color: white;
+    transition: transform 0.4s ease;
+}
+
+.eight:hover {
+    transform: scale(1.15);
+    
+}
+
+.eight img {
+    width: 45%;
+}
+
+
+h1 {
+    line-height: 1.8rem;
+}
+
+h2 {
+    line-height: 1.2rem;
+}
+
+h3  {
+    line-height: 1rem;
+}
+
+.attribution {
+    background-color: rgb(44, 10, 10);
+    border-radius: 10px;
+    padding: 1.2rem;
+    text-align: center;
+    color: white;
+
+    grid-column-start: 2;
+    grid-column-end: 4;
+    box-shadow: 10px 5px 15px 0 rgba(0, 0, 0, 0.3);
+    transition: transform 0.4s ease;
+}
+
+.attribution:hover {
+    transform: scale(1.15);
+}
+
+a {
+    color: rgba(240, 214, 205, 0.767);
+}
+
+@media (max-width: 400px) {
+
+    .container {
+        height:min-content;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+
+    .one, .two, .three, .four, .five, .six, .seven, .eight, .attribution {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .one { order: 7;}
+    .two { order: 1;}
+    .three { order: 4; text-align: center;}
+    .four { order: 2;}
+    .five { order: 3; padding-bottom: 0; margin-bottom: 0;}
+    .six { order: 8;}
+    .seven { order: 6;}
+    .eight { order: 5; display: flex; flex-direction: column; text-align: center;}
+    .attribution {order: 9;}
+
+    .four img {
+        width: 110%;
+    }
+
+    .five img {
+        width: 70%;
+        margin: 0;
+    }
+
+    .three img {
+        width: 100%;
+        height: 70%;
+    }
+
+    .eight img {
+        width: 90%;
+    }
+
+    .seven img {
+        width: 50%;
+    }
+
+    .one img {
+        width: 70%;
+    }
+
+    .six img {
+        width: 80%;
+    }
+
+}
